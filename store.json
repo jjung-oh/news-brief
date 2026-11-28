@@ -1,28 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863871&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "한밤중 일산 아파트서 불…\"전기난로로 인한 화재 추정\"",
-  "summary": "어젯밤 10시 30분쯤, 일산 서구의 한 14층짜리 아파트 13층에서 불이 나 1시간여 만에 꺼졌습니다.이 불로 다친 사람은 없었지만, 주민 5…",
-  "ts": "2026-11-26T04:30:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863846&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "미 금융범죄 단속기관도 해킹 피해…일부 시스템 가동 중단",
-  "summary": "▲ 미국 재무부 청사최근 미국 정부기관의 사이버 보안 사고가 잇따르는 가운데 자금세탁 등 금융범죄 방지를 담당하는 미 재무부 산하 기…",
-  "ts": "2026-11-26T04:07:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863844&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "미 무역대표, 젠슨 황 복귀에 \"트럼프, 경제·안보 균형 맞춰\"",
-  "summary": "▲ 젠슨 황 엔비디아 CEO와 도널드 트럼프 미국 대통령'엔비디아 사태'를 앞두고 미국 행정부 내 치열한 논쟁이 있었으며, 도널드 트럼프 대통령이 엇갈린 주장 사이에서 균형점을 찾은 결과 젠슨 황의 엔비디아 최고경영자 복귀에 힘을 싣게 됐다고 제이미슨 그리어 미 무역대표부 대표가 전했습니다.그리어 대표는 현지시간 25일 CNBC 방송에 출연, 엔비디아 사태에 대해 \" 모두가 대통령에게 각자의 견해를 제시했다.",
-  "ts": "2026-11-26T04:05:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863843&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "스페인 카나리아 제도에 하루새 이주민 2천100명…역대 최다",
-  "summary": "▲ 스페인 카나리아제도 엘이에로섬에 도착한 이주민들북아프리카 모로코에서 가까운 스페인 카나리아 제도에 지난 24시간 동안 이주민 2천…",
-  "ts": "2026-11-26T04:03:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863911&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "S&P, 엔비디아 신용등급 강등 경고…\"경영·지배구조 평가 악화\"",
@@ -3712,5 +3688,23 @@
   "title": "타이완 지방선거서 야당 국민당 '11대10' 신승…집권 민진당 약진",
   "summary": "▲ 장완안 대만 타이베이시장라이칭더 타이완 총통의 '중간 평가'이자 2028년 대선의 전초전 격으로 28일 치러진 타이…",
   "ts": "2026-11-29T00:57:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868147&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "인천 십리포해수욕장 인근 산불…대응 1단계 발령",
+  "summary": "▲ 산불조심인천 영흥도에서 산불이 나 소방 당국이 대응 1단계를 발령하고 진화에 나섰습니다.산림청과 인천소방본부는 어젯밤 10시 50…",
+  "ts": "2026-11-29T04:18:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868142&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "미 증시 흔들려도 개미는 '사자'…가계 금융자산 40%가 미국 주식",
+  "summary": "▲ 뉴욕 증권거래소최근 인공지능 관련 기술주 급락에도 미국 개인 투자자들의 주식 매수 열기가 이어지는 가운데, 미국 가계의 금융자산에…",
+  "ts": "2026-11-29T04:00:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868141&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "미 의회에 MZ 의원 대거 입성…의원실 추첨까지 찍어 SNS 공개",
+  "summary": "▲ 댄 고 당선인미국 연방의회에 MZ세대 의원이 대거 진출하면서 '밀실 논의'로 대표되는 의회 문화에 변화의 조짐이 보…",
+  "ts": "2026-11-29T03:59:00+09:00"
  }
 }
