@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863782&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "하루짜리 신기루 '젠슨 황 효과'…삼전닉스 폭락",
-  "summary": "젠슨황의 복귀 효과는 짧았습니다. 오늘 코스피는 어제 올랐던 것 이상 그대로 반납하면서 4천600선까지 밀렸습니다. 삼성전자와 SK하이닉스도 10% 안팎으로 폭락했습니다.",
-  "ts": "2026-11-26T00:44:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863819&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "미 무역대표, '과잉생산 관세' 근거로 \"한국, 정부 지원·인프라 계획 다수 발표\"",
-  "summary": "▲ 제이미슨 그리어 미국 무역대표부 대표제이미슨 그리어 미국 무역대표부 대표는 한국에 대한 관세율을 2.5%포인트 상향한 '과…",
-  "ts": "2026-11-26T00:53:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863830&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "이란군 \"호르무즈서 LNG선·유조선 기뢰 충돌 화재\"",
@@ -3736,5 +3724,17 @@
   "title": "EBS 사장 최종 후보 3명 확정…29일 이사회 면접심사",
   "summary": "▲ EBS 한국교육방송공사EBS 차기 사장 최종 후보자가 3명으로 압축됐습니다.EBS는 28일 사장후보국민추천위원회 심사를 거쳐 이사…",
   "ts": "2026-11-28T22:57:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868124&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+  "summary": "▲ 사우디 아람코의 원유 저장시설 (위 사진은 기사 내용과 관련이 없습니다.)예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 2…",
+  "ts": "2026-11-29T00:59:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868123&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "타이완 지방선거서 야당 국민당 '11대10' 신승…집권 민진당 약진",
+  "summary": "▲ 장완안 대만 타이베이시장라이칭더 타이완 총통의 '중간 평가'이자 2028년 대선의 전초전 격으로 28일 치러진 타이…",
+  "ts": "2026-11-29T00:57:00+09:00"
  }
 }
