@@ -1,27 +1,9 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863853&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "술 몰아 마시기 vs 자주 마시기…더 위험한 쪽은?",
-  "summary": "같은 양의 술을 마실 때 어떤 게 더 몸에 안 좋을까요?자주 나눠 마시는 사람이 한 번에 몰아 마시는 사람보다 위암 위험이 높다는 연구 결과가 …",
-  "ts": "2026-11-26T07:31:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863851&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "달리는 차량 사이 할머니…\"내가 바보가 됐어요\" 눈물",
-  "summary": "치매증상을 앓는 한 할머니가 도로 한복판에서 길을 잃고 헤매고 있었습니다.다행히 한 경찰의 도움으로 무사히 집으로 돌아갈 수 있었는데요.기사 함…",
-  "ts": "2026-11-26T07:36:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863981&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "임대주택 현장 찾은 이 대통령…\"주거 사다리 역할 해야\"",
   "summary": "이재명 대통령이 내 집 마련으로 가기 위한 주거 사다리 역할을 공적임대주택이 해야 한다고 밝혔습니다. 불안한 전월세 시장을 안정시키겠다며 203…",
   "ts": "2026-11-26T07:42:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863854&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "전기차, 반값에 구매?…'배터리 리스제' 검토",
-  "summary": "배터리를 제외한 전기차를 기존 가격의 절반 수준에 구매하는 방안이 검토되고 있는 것으로 알려졌습니다.차체와 배터리의 소유권을 분리하는 '…",
-  "ts": "2026-11-26T07:39:00+09:00"
  },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863859&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
@@ -52,12 +34,6 @@
   "title": "또 역대 하루 최다 이민자들 몰렸다…\"유럽이 책임져야\"",
   "summary": "아프리카 대륙과 가까운 스페인 땅, 카나리아 제도로 최근 아프리카 이민자들이 몰리고 있습니다. 하루 기준으로 섬으로 들어온 이민자 숫자 역대 최…",
   "ts": "2026-11-26T07:44:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863979&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "S&P, 엔비디아 신용등급 강등 검토…\"부정적 관찰 대상\"",
-  "summary": "국제 신용평가사 S&P가 엔비디아의 기업 신용등급과 선순위 무담보 채권 신용등급을 부정적 관찰 대상에 올렸습니다.부정적 관찰 대상은 당장 신용등…",
-  "ts": "2026-11-26T07:40:00+09:00"
  },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863849&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
@@ -3640,5 +3616,11 @@
   "title": "LA 앞바다 규모 5.0 지진…착륙하던 여객기 재이륙 소동",
   "summary": "▲ 현지 시간 28일 발생한 규모 5.0 지진으로 파손된 미국 캘리포니아주 로스앤젤레스 국제공항 터미널 창문 옆을 사람들이 지나가고 …",
   "ts": "2026-11-29T07:14:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868267&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "폐가 마대자루 열자 시신…'다둥이 부부' 충격 검색 기록",
+  "summary": "창녕 폐가 아기 시신 유기 사건의 진실은?28일 방송된 SBS '그것이 알고 싶다'에서는 창녕 폐가 아기 시신 유기 사건을 추적했다.올해 3월 경남 창녕군 시골 마을의 한 폐가에서 수상한 물건이 발견됐다.",
+  "ts": "2026-11-29T07:38:00+09:00"
  }
 }
