@@ -1,34 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865916&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "트럼프 \"중간선거 전 발표된 3분기 성장률 가짜…즉각 조사를\"",
-  "summary": "▲ 도널드 트럼프 미국 대통령도널드 트럼프 미국 대통령은 3분기 성장률이 중간선거 전에는 크게 낮게 발표됐다며 의도적 조작 의혹을 제…",
-  "ts": "2026-11-27T04:40:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865913&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "트럼프 \"푸틴에 유럽 침략 중단 요구…우크라 종전 가능\"",
-  "summary": "▲ 중국 선전에서 만난 도널드 트럼프 미국 대통령과 블라디미르 푸틴 러시아 대통령도널드 트럼프 대통령은 현지시간 어제 최근 중국에서 …",
-  "ts": "2026-11-27T04:31:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865883&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "사우디 정유시설 피격으로 1명 사망…가동 일시 중단",
-  "summary": "▲ 사우디아라비아 리야드의 석유 시설에서 검은 연기가 치솟고 있다. (위 사진은 기사 내용과 관련이 없습니다.)사우디아라비아 남부 자…",
-  "ts": "2026-11-27T04:04:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865880&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "차기 ECB 총재에 '비둘기파' 스페인 데코스",
-  "summary": "▲ 파블로 에르난데스 데코스스페인 출신인 파블로 에르난데스 데코스 사무총장이 차기 유럽중앙은행 총재로 내정됐습니다.유럽연합 특별정상회…",
-  "ts": "2026-11-27T04:01:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865878&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "미국의 새 관세 시행 땐 평균 관세율 13.9%",
-  "summary": "▲ 2025년 4월 2일 상호관세 발표하는 도널드 트럼프 미국 대통령 도널드 트럼프 미국 행정부가 산업 과잉생산을 이유로 추진하는 새…",
-  "ts": "2026-11-27T03:56:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865937&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
@@ -2752,5 +2722,17 @@
   "title": "네타냐후·아이젠코트, '총리 윤번제' 연정 담판…\"합의 불발\"",
   "summary": "▲ 가디 아이젠코트 야샤르당 대표와 베냐민 네타냐후 이스라엘 총리베냐민 네타냐후 이스라엘 총리와 차기 연정 구성권을 쥔 야권 블록의 …",
   "ts": "2026-11-30T03:23:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868971&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "이란 리알화 가치 또 사상 최저…달러당 300만리알 찍어",
+  "summary": "▲ 이란 테헤란 도심의 외환 거래 중심지인 페르도우시 광장에서 한 거리 환전상이 현재 통용되는 지폐와 혁명 이전의 지폐들을 진열해 놓…",
+  "ts": "2026-11-30T03:54:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868970&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "'AI' 대신 'SI' 쓰자는 트럼프, 미 증권거래위 통해 기업 압박",
+  "summary": "▲ 도널드 트럼프 미국 대통령도널드 트럼프 미국 대통령이 인공지능(AI·Artificial Intelligence)을 슈퍼지능(SI·…",
+  "ts": "2026-11-30T03:47:00+09:00"
  }
 }
