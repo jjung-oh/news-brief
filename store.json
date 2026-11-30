@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867414&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "화성 동탄서 승용차가 오토바이 치고 인도 돌진…3명 부상",
-  "summary": "▲ 화성 동탄 승용차-오토바이 사고오늘 저녁 6시 40분쯤 경기 화성시 동탄구 반송동의 한 사거리에서 30대 여성이 몰던 승용차가 오…",
-  "ts": "2026-11-27T22:58:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867417&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "러시아, 항공유 수출 금지 내년 3월까지 4개월 연장",
-  "summary": "▲ 러시아 정유소가 우크라이나 공습에 불타는 모습 러시아 정부는 이달 30일 종료 예정이었던 항공유 수출 금지 조치를 2027년 3월…",
-  "ts": "2026-11-27T23:49:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867461&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "극초음속 미사일 '치르콘' 탑재 첫 러 핵잠 취역…푸틴, 직접 현장 참관",
@@ -2854,5 +2842,11 @@
   "title": "김정은, 열차 타고 베이징으로…첫 국빈 방문",
   "summary": "김정은 북한 국무위원장이 집권 이후 처음으로 중국을 국빈 방문합니다. 베이징에서 시진핑 중국 국가주석과 정상회담을 가질 것으로 보이는데, 지난 …",
   "ts": "2026-11-30T21:28:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870820&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "부천서 어린이집 승합차 등 3대 충돌…어린이 5명 등 7명 부상",
+  "summary": "▲ 경기 부천시 원종사거리 사고 현장오늘 오후 3시 45분쯤 경기 부천시 원종사거리에서 어린이집 승합차와 시내버스 등 차량 3대가 잇…",
+  "ts": "2026-11-30T22:48:00+09:00"
  }
 }
