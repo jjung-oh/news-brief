@@ -1,22 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868335&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "경주서 산불 나 주민 23명 대피…헬기 13대 투입",
-  "summary": "▲ 경주 산불 진화에 동원된 인력과 장비오늘 새벽 1시 36분쯤 경북 경주시 양남면 상라리 인근 야산에서 산불이 났습니다.경주시와 산…",
-  "ts": "2026-11-29T08:25:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868333&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "김건희 '매관매직' 내주 대법 판단…'제자 성폭행' 남경주 선고도",
-  "summary": "김건희 씨의 '매관매직' 의혹 사건 상고심 선고가 다음 주 이뤄집니다.12·3 비상계엄 명분을 만들기 위해 '평양 무인기 …",
-  "ts": "2026-11-29T08:24:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868323&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "후티-사우디, 서로 수도 겨냥해 '맞불'…예멘 내전 충돌 격화",
-  "summary": "▲ 현지 시간 28일 예멘 수도 사나에서 공습을 받아 불탄 차량예멘 내전에서 전쟁을 재개한 친이란 반군 후티와 사우디아라비아 주도 연…",
-  "ts": "2026-11-29T08:06:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868419&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "규제에 탈서울?…서울 거주자 경기 아파트 매수 4년 만에 최대",
@@ -4078,5 +4060,95 @@
   "title": "비핵화 언급 없이…\"관계 최우선\"·\"체제 지지\"",
   "summary": "중국에 국빈 방문한 김정은 북한 국무위원장이 방중 첫날인 어제 저녁 시진핑 중국 국가주석과 정상회담을 열었습니다. 김 위원장은 북중 관계 발전을…",
   "ts": "2026-12-02T06:16:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873265&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "11월 소비자물가 2.7% 올랐다…3개월 연속 2% 중후반",
+  "summary": "▲ 지난달 26일 서울의 한 대형마트에서 장을 보는 시민 모습소비자물가 상승률이 3개월 연속 2%대 중후반을 기록했습니다.본격적인 김…",
+  "ts": "2026-12-02T08:10:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873010&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[글로벌 마켓시황] 3대 지수 모두 상승 마감…연준 추가 긴축 부담 커져",
+  "summary": "글로벌 시황입니다.먼저 뉴욕증시부터 살펴보겠습니다.미증시 3대지수가 일제히 상승 마감했습니다.나스닥이 1.31% 올랐고 S&P 500지수도 7천…",
+  "ts": "2026-12-02T07:51:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873115&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "'석유 최고가격제' 첫 보전금 발표…정유사 주장 4분의 1만 인정",
+  "summary": "중동 전쟁으로 기름값이 천정부지로 오르면서 가격 상한을 정부가 정하는 석유 최고가격제가 3월부터 시행됐죠. 이렇게 생긴 손실을 갚아주는 첫 정산…",
+  "ts": "2026-12-02T07:44:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873277&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"외출 자제\" 증평군 재난문자…암모니아 누출 4명 이송",
+  "summary": "오늘 오전 6시 30분쯤 충북 증평군 도안면 노암리의 한 식품 물류센터에서 암모니아 약 500㎏이 누출됐습니다.소방당국은 냉동창고의…",
+  "ts": "2026-12-02T08:17:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873026&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"밥은 안 먹고 간다\"…'편지 한 장'에 채권추심도 물렸다",
+  "summary": "친구에게 3천만 원을 빌려줬다가 돌려받지 못해서 채권추심까지 의뢰한 남성이 마음을 바꿨다는데 어떤 계기가 있었던 건가요?네, 최근 SNS에 한 신용정보회사 직원이 채권추심 업무를 하면서 겪은 사연이 올라왔습니다.2년째 3천만 원을 갚지 못한 친구가 돈을 빌려준 친구의 결혼식에 찾아와서 축의금 7만 2천 원과 편지 한 장을 남겼는데요.봉투에는 1만 원짜리와 1천 원짜리 지폐가 섞여 있었고 편지에는 \"결혼 축하한다.",
+  "ts": "2026-12-02T08:08:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873025&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"방 안 흡연 자제\" 요청에 '팽팽'…주민 투표까지",
+  "summary": "한 아파트에서 집 안에서 담배를 피워도 되는지를 놓고 주민투표까지 벌였다는 소식이네요? 네, 최근 온라인 커뮤니티에는 한 아파트 엘리베이터에 붙…",
+  "ts": "2026-12-02T08:02:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873024&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "한국 등산복이 '러시아코어'?…뜻밖의 인기 이유 보니",
+  "summary": "우리나라에선 좀 촌스럽다고 여겨지는 원색의 패딩이 러시아 젊은 층 사이에서 인기라고요?최근 러시아의 한 의류 중고업체가 서울 동묘시장을 찾아 국…",
+  "ts": "2026-12-02T07:57:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873023&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "아기 강아지 풀어두고 \"안아보세요\"…'위험천만' 홍보 논란",
+  "summary": "한 펫숍이 강아지를 판매하기 위해 벌인 홍보 방식이 논란이라고요?네, 최근 온라인커뮤니티에 공개된 영상에는 경기 남양주의 한 펫숍이 강아지 여러…",
+  "ts": "2026-12-02T07:45:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873021&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "모두의 안전 지킨다…'안심 순찰대' 신설·'귀가 동행' 확대",
+  "summary": "귀갓길 동행 확대, 범죄 위험이 큰 지역을 순찰하는 '안심 순찰대'가 신설되고 귀가 동행 서비스도 전국적으로 확대될 전망입니다.정…",
+  "ts": "2026-12-02T07:41:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873020&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "7개월 치 진료확인서가 'AI 조작'?…출결 관리도 '비상'",
+  "summary": "AI를 이용한 부정행위 학교 출결 관리로까지 번지고 있습니다.그 현장의 이야기를 함께 살펴보시죠.최근 파주의 한 고등학교에서는 한 학생이 AI로…",
+  "ts": "2026-12-02T07:36:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873029&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "'고대 유적' 무단으로 뛰어다닌 선수들?…언덕 올라가더니",
+  "summary": "요즘 러닝 열풍에 아무리 달리기가 좋다고 해도 넘지 말아야 할 선이 있는 법이죠.칠레에서 고대 유적을 무단으로 뛰어다닌 사람들이 논란을 사고 있…",
+  "ts": "2026-12-02T08:23:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873271&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "'가능한 사랑' 뉴욕비평가협회상 2관왕…전도연 여우주연상",
+  "summary": "▲ 지난달 30일 미국 뉴욕 시프리아니 월스트리트에서 열린 고담 독립영화상(Gotham Independent Film Awards) …",
+  "ts": "2026-12-02T08:21:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873028&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "크리스마스 코앞인데 '트리 도둑'?…수십 그루 훔쳐 달아나",
+  "summary": "이번엔 미국 오리건주 포틀랜드입니다.한 남성이 주변을 살피더니 나무를 쉴 새 없이 트레일러에 옮겨 싣는데요.이 남성은 한밤중 크리스마스트리 판매…",
+  "ts": "2026-12-02T08:19:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873278&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[속보] '오마하의 현인' 워런 버핏 96세로 사망＜AFP＞",
+  "summary": "'오마하의 현인' 워런 버핏 96세로 사망 <AFP>",
+  "ts": "2026-12-02T08:18:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873027&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "선로 안으로 뛰어오더니…종이 한 장 차이로 피했다",
+  "summary": "잠깐의 방심과 서두름은 돌이킬 수 없는 사고로 이어질 수 있는데요.가슴을 쓸어내리게 하는 현장부터 확인해 보시죠.라트비아의 한 기차역입니다.등에…",
+  "ts": "2026-12-02T08:16:00+09:00"
  }
 }
