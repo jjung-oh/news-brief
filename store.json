@@ -1,10 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868971&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이란 리알화 가치 또 사상 최저…달러당 300만리알 찍어",
-  "summary": "▲ 이란 테헤란 도심의 외환 거래 중심지인 페르도우시 광장에서 한 거리 환전상이 현재 통용되는 지폐와 혁명 이전의 지폐들을 진열해 놓…",
-  "ts": "2026-11-30T03:54:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869015&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "\"핵심지역 부동산, 놀라울 정도로 하락\"",
@@ -4828,5 +4822,17 @@
   "title": "'오마하의 현인' 버핏 별세…마지막 원칙은 '친절'",
   "summary": "투자의 전설로 불리며 투자자들의 길잡이였던 워런 버핏이 별세했습니다. 세계 최고 부자임에도 늘 검소했던 버핏은 우리 돈으로 80조 원을 기부하고 떠나 마지막까지 큰 울림을 남겼습니다.뉴욕에서 김현우 특파원입니다.",
   "ts": "2026-12-03T01:16:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875048&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "지구의 허파 아마존 불탄다…\"고의로 불 내 밀림 훼손\"",
+  "summary": "▲ 아마존 화재'지구의 허파'로 불리는 아마존 열대우림에 개간을 노린 불법 방화가 잇따르고 있습니다.현지시간 2일 AP…",
+  "ts": "2026-12-03T04:54:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875046&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "젠슨 황 사태에 미 상무도 상원 출석키로…대중 수출 통제 부실 의혹",
+  "summary": "▲ 하워드 러트닉 미국 상무장관하워드 러트닉 미국 상무장관이 젠슨 황 엔비디아 최고경영자 스캔들로 불거진 대중 수출통제 관리 부실 의…",
+  "ts": "2026-12-03T04:52:00+09:00"
  }
 }
