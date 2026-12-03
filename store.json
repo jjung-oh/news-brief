@@ -1,34 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870904&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"클라우드법 우려 대응하라\"…미, 외교관 동원해 빅테크 방어",
-  "summary": "▲ 마코 루비오 미국 국무장관미국 정부의 데이터 접근을 우려한 유럽 등 각국에서 미국 기술기업에 불이익을 주거나 이들을 배제하려는 움…",
-  "ts": "2026-12-01T03:35:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870900&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "김정은 방중에 쏠린 미국의 눈…\"트럼프 뿌리치고 중국 방문\"",
-  "summary": "▲ 트럼프 미 대통령, 김정은 북한 국무위원장아시아 지역 방문 기간에 만나자는 도널드 트럼프 미국 대통령의 요청을 끝내 뿌리친 김정은…",
-  "ts": "2026-12-01T03:34:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870899&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "NYT \"트럼프-엔비디아 1천억대 투자 고리…이해충돌 10여 건\"",
-  "summary": "▲ 도널드 트럼프 미국 대통령과 젠슨 황 엔비디아 CEO도널드 트럼프 미국 대통령 일가가 인공지능 반도체 기업 엔비디아와 직간접적으로…",
-  "ts": "2026-12-01T03:33:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870898&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "젠슨황, 1일 의회 출석대비 '모의 청문회'…민주당 출신 인사들 고용",
-  "summary": "▲ 젠슨 황 엔비디아 최고경영자 젠슨 황 엔비디아 최고경영자가 미국 연방의회 증언에 앞서 변호사들과의 '모의 청문회'를…",
-  "ts": "2026-12-01T03:29:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870894&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"김정은 전용열차, 오늘 새벽 1시쯤 중국 진입한 듯\"…일본 FNN 보도",
-  "summary": "▲ 김정은김정은 북한 국무위원장이 탄 것으로 추정되는 특별열차가 오늘 새벽 북중 접경 다리를 건너 중국에 들어간 것으로 보인다고 일본…",
-  "ts": "2026-12-01T03:12:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870951&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "강릉 성산면서 산불, 강풍 타고 확산…인근 주민 대피 명령",
@@ -4780,5 +4750,17 @@
   "title": "깜짝 등장해 '안보' 강조…의회선 칩 중국 유출 인정",
   "summary": "젠슨 황 엔비디아 CEO가 복귀 뒤 첫 공개 행사에 나섰지만 각종 의혹에는 입을 닫았습니다. 다만 의회 비공개 조사에서는 엔비디아 칩의 중국 유출 사실을 처음 인정했습니다.뉴욕에서 김현우 특파원입니다.",
   "ts": "2026-12-04T00:51:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877039&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "엔비디아칩 중국 밀반입 첫 공개 인정…의혹 대부분은 부인",
+  "summary": "▲ 젠슨 황이 3일 상원 은행위원회 청문회에 출석했다젠슨 황 엔비디아 최고경영자는 현지시간 3일 상원 은행위원회 공개 청문회에 출석,…",
+  "ts": "2026-12-04T04:18:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877035&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "트럼프, 젠슨 황 청문회 중 엄호…\"엔비디아 성장에 집중케 해야\"",
+  "summary": "▲ 젠슨황 CEO와 트럼프 대통령도널드 트럼프 미국 대통령은 현지시간 3일 젠슨 황 엔비디아 최고경영자가 출석한 연방 상원 은행위원회…",
+  "ts": "2026-12-04T04:07:00+09:00"
  }
 }
