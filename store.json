@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872745&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "제자 성폭행에 \"비난 가능성 커\"…탄원서 알려지자 사과",
-  "summary": "뮤지컬 배우 남경주 씨가 교수로 재직하며 제자를 성폭행한 혐의로 1심에서 징역 1년 6개월을 선고 받았습니다. 탄원서를 제출한 동료 배우들을 향…",
-  "ts": "2026-12-01T21:02:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872859&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "심정지 상태로 발견된 시흥 살인사건 피의자 끝내 숨져",
-  "summary": "▲ 경기 시흥경찰서 전경경기 시흥시에서 60대 남성을 흉기로 살해한 뒤 달아났다가 심정지 상태로 발견된 50대 피의자가 병원으로 옮겨…",
-  "ts": "2026-12-01T21:00:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872943&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "외교차관보, 중국 대사 면담…\"북중 교류, 한반도 평화 기여하길\"",
@@ -70,12 +58,6 @@
   "title": "남원서 승용차에 치인 80대 보행자 숨져",
   "summary": "오늘 저녁 6시 반쯤 전북 남원시 주생면의 한 편도 1차로 도로에서 승용차가 보행자 80대 여성 A 씨를 들이받았습니다.이 사고로 A 씨는 머리…",
   "ts": "2026-12-01T22:15:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872901&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "부산도시철도 운전실 침입 시도한 중학생 3명 검거",
-  "summary": "▲ 전동차 운전실 무단침입 시도한 중학생들중학생들이 운행 중인 부산도시철도 전동차 운전실에 무단으로 침입하려다 붙잡혀 경찰로 넘겨졌습…",
-  "ts": "2026-12-01T21:47:00+09:00"
  },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872763&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
@@ -4510,5 +4492,35 @@
   "title": "인도서 '가짜 술' 마시고 최소 25명 사망·36명 입원",
   "summary": "▲ 인도 국기인도에서 가짜 술로 추정되는 술을 마신 주민 최소 25명이 사망했습니다.4일 로이터 통신과 이코노믹타임스 등 현지 매체들…",
   "ts": "2026-12-04T19:15:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878459&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"김밥 시켜줘\"…챗GPT도 뛰어든 'AI 비서'",
+  "summary": "말 한마디면 인공지능이 대신 음식을 주문하고, 또 옷까지 골라주는 AI 비서 경쟁이 달아오르고 있습니다.국내외 빅테크들이 앞다퉈 이 시장에 뛰어…",
+  "ts": "2026-12-04T21:32:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878468&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "클로징",
+  "summary": "8시 뉴스 마칩니다.시청해 주신 여러분 고맙습니다.",
+  "ts": "2026-12-04T21:02:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878461&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "노로바이러스 기승…환자 10명 중 4명 영유아",
+  "summary": "올겨울 노로바이러스 감염증 유행이 예년보다 두드러져 질병관리청이 주의를 당부했습니다.11월 4주차 병원 210곳 표본감시 결과 노로바이러스 환자…",
+  "ts": "2026-12-04T21:32:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878460&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "서울 시내버스 기사 통상임금 '일부 승소'",
+  "summary": "서울 시내버스 노동자들이 회사를 상대로 낸 통상임금 관련 소송 1심에서 일부 승소했습니다.서울중앙지방법원은 삼성여객과 우신버스 등 2개 버스 회…",
+  "ts": "2026-12-04T21:32:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878458&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "AI 뚫는 '200분' 면접…정답 아닌 '과정' 본다",
+  "summary": "인공지능이 몇 분 만에 수능 만점을 맞는 시대에, 대학들은 학생을 어떻게 선발하고 평가할 것인지 고민이 깊습니다. 그래서 단순한 정답을 묻는 대신 문제 해결 과정과 사고력을 평가하는 새로운 방식이 떠오르고 있습니다.정성진 기자가 취재했습니다.",
+  "ts": "2026-12-04T21:32:00+09:00"
  }
 }
