@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877039&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "엔비디아칩 중국 밀반입 첫 공개 인정…의혹 대부분은 부인",
-  "summary": "▲ 젠슨 황이 3일 상원 은행위원회 청문회에 출석했다젠슨 황 엔비디아 최고경영자는 현지시간 3일 상원 은행위원회 공개 청문회에 출석,…",
-  "ts": "2026-12-04T04:18:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877035&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "트럼프, 젠슨 황 청문회 중 엄호…\"엔비디아 성장에 집중케 해야\"",
-  "summary": "▲ 젠슨황 CEO와 트럼프 대통령도널드 트럼프 미국 대통령은 현지시간 3일 젠슨 황 엔비디아 최고경영자가 출석한 연방 상원 은행위원회…",
-  "ts": "2026-12-04T04:07:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877124&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "김대식 \"임웅순, 잠실 장모집 공짜 거주…고덕아파트는 임대\"",
@@ -2824,5 +2812,11 @@
   "title": "\"타격하겠다\" 하루 만에…사우디 첫 마천루 드론 피격",
   "summary": "▲ 사우디아라비아 리야드의 랜드마크인 파이살리아 타워 인근의 현지인들 사우디아라비아 수도 리야드의 상징적 초고층 빌딩인 파이살리아 타…",
   "ts": "2026-12-07T02:43:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880129&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "팔 곡식은 넘치는데 밥상은 '텅'…아르헨 빈곤율 다시 43%대",
+  "summary": "▲ 아르헨티나의 수도 부에노스아이레스에 위치한 대형마트가 한산하다.세계적인 농축산물 수출국인 아르헨티나에서 빈곤율이 다시 43%대로 …",
+  "ts": "2026-12-07T04:08:00+09:00"
  }
 }
