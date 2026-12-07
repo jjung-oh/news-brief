@@ -1,34 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878629&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "파키스탄, 미·이란에 '이슬라마바드 회담' 제안…중재 노력",
-  "summary": "▲ 마수드 페제시키안 이란 대통령과 셰바즈 샤리프 파키스탄 총리미국과 이란 간의 평화 협상을 중재했던 파키스탄이 자국 수도인 이슬라마…",
-  "ts": "2026-12-05T01:49:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878626&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "트럼프 \"TSMC, 미 텍사스에도 반도체 공장 하나 지을 것\"",
-  "summary": "▲ TSMC도널드 트럼프 미국 대통령이 타이완 최대 반도체 위탁생산 업체인 TSMC가 미국 애리조나에 이어 텍사스에도 반도체 공장을 …",
-  "ts": "2026-12-05T01:40:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878623&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "트럼프 \"푸틴 G20 안 올 듯\"…2차 미·중·러 정상회담 불발",
-  "summary": "▲ 푸틴 러시아 대통령, 시진핑 중국 국가주석, 트럼프 미국 대통령도널드 트럼프 미국 대통령이 오는 14일부터 이틀간 미 플로리다주 마이애미에서 열리는 주요 20개국 정상회의에 블라디미르 푸틴 러시아 대통령 참석하지 않을 것 같다고 말했습니다.트럼프 대통령은 현지시간 4일, 백악관에서 취재진과 만난 자리에서 푸틴 러시아 대통령 참석 여부에 대한 질문에 \"그렇지 않을 것으로 보인다.",
-  "ts": "2026-12-05T01:36:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878620&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이란, '육로 교역' 확대 위한 정상회의 개최…미국 해상 봉쇄에 안간힘",
-  "summary": "▲ 손을 잡고 행사장에 입장하는 마수드 페제시키안 이란 대통령과 셰바르 샤리프 파키스탄 총리미국의 해상 봉쇄와 전방위 경제 제재에 직…",
-  "ts": "2026-12-05T01:25:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878617&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"SK하이닉스, 미 뉴욕주 '450억 달러 규모' 반도체 공장 계획 철회\"",
-  "summary": "▲ SK하이닉스 솔리다임SK하이닉스가 미국 뉴욕주에 대규모 낸드플래시 메모리 반도체 공장을 건설하려던 계획을 철회했다는 외신 보도가 …",
-  "ts": "2026-12-05T01:13:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878640&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "연말 음주운전 특별단속…90분 만에 9명 적발",
@@ -2830,5 +2800,29 @@
   "title": "'가능한 사랑' 골든글로브 외국어 작품상 등 4개 부문 후보",
   "summary": "이창동 감독의 영화 '가능한 사랑'이 미국 영화계의 권위 있는 시상식인 골든글로브에서 4개 부문 후보로 이름을 올렸습니다.골든글로…",
   "ts": "2026-12-08T00:51:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881852&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[단독] \"중국산도 허용해 달라\"…테슬라 자율주행 재신청",
+  "summary": "국내에서 중국산 테슬라 차가 18만 대가 넘게 팔렸는데, 아직 자율주행보조 기능이 막혀있습니다. 그런데 테슬라가 국토부에 다시 이 기능을 허락해…",
+  "ts": "2026-12-08T01:04:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881878&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "서울 서대문구 단독주택 화재로 60대 남성 숨져",
+  "summary": "▲ 홍은동 화재 현장어제 낮 2시 50분쯤 서울 서대문구 홍은동에 있는 2층짜리 단독주택 1층에서 불이 나 약 30분 만에 꺼졌습니다…",
+  "ts": "2026-12-08T01:18:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881851&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "경보 듣고 맨몸으로…소방관들 출근길 투혼",
+  "summary": "지난달 서울의 한 아파트 주차장에서 불이 났는데 근처를 지나던 소방관들이 달려와 진화한 일이 뒤늦게 알려졌습니다. 자칫 큰 피해로 이어질 수 있…",
+  "ts": "2026-12-08T01:01:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881850&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "출입금지 이어지자 \"정문 앞에 두고 오겠다\"",
+  "summary": "단지는 물론 지하 주차장까지 배달 오토바이 출입을 막은 아파트에 대해 배달노조가 단체 행동에 나서기로 했습니다. 노조는 해당 아파트 단지는 정문 앞까지만 음식을 배달할 테니 이를 배달 완료로 인정해달라고 플랫폼 측에 요구하기로 했습니다.임지현 기자입니다.",
+  "ts": "2026-12-08T00:59:00+09:00"
  }
 }
