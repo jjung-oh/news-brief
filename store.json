@@ -1,28 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878821&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "미 F-16, 호르무즈 인근서 추락…\"무인수상정이 조종사 구조\"",
-  "summary": "▲ 중동에서 초계비행하는 미 F-16 전투기 미군의 F-16 전투기가 호르무즈 해협 인근에서 추락했고, 무인수상정이 투입돼 조종사를 …",
-  "ts": "2026-12-05T08:50:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878820&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "마운자로 제조사, '스시자로' 열풍에 \"일본 당뇨환자 공급 부담 우려\"",
-  "summary": "▲ 마운자로비만 치료제 마운자로 제조사 일라이 릴리가 한국인들의 일본 '원정 구매' 열풍 탓에 현지 당뇨병 환자들에 대…",
-  "ts": "2026-12-05T08:49:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878807&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "쿠바 수도 상공에 나타난 소형비행기…'자유선거·언론자유 촉구' 전단 살포",
-  "summary": "▲ 쿠바의 시민들 쿠바 수도 상공에 소형 비행기들이 나타나 자유로운 선거와 언론 자유를 촉구하는 전단을 대량 살포한 뒤 사라졌습니다.…",
-  "ts": "2026-12-05T08:21:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878802&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"삼성전자, 미 냉각 시스템 업체 '모덱서스' 인수 막바지\"",
-  "summary": "▲ 모덱서스 솔루션스삼성전자가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션스 인수를 위한 막바지 협상을 진행 중이란 외신 보도가 …",
-  "ts": "2026-12-05T08:47:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878858&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "\"김정은 방중 때 고려항공 비정기 노선 평양-톈진 운항\"",
@@ -2860,5 +2836,53 @@
   "title": "암 견뎌낸 6살 소년에게…경찰청장의 잊지 못할 선물",
   "summary": "미국에서는 산타클로스뿐 아니라 경찰도 착한 아이들에게 특별한 선물을 주나 봅니다.암을 견뎌낸 6살 소년에게 경찰이 평생 잊지 못할 선물을 안겨줬…",
   "ts": "2026-12-08T07:57:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882123&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[속보] LG엔솔, 생산공장 3곳 추가 재가동…15곳 중 13곳 정상화",
+  "summary": "LG엔솔, 생산공장 3곳 추가 재가동...15곳 중 13곳 정상화",
+  "ts": "2026-12-08T08:28:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882142&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "쌍둥이 판다 중국으로…'마지막 배웅' 날짜 나왔다",
+  "summary": "▲ 중국으로 이송 앞두고 있는 에버랜드 쌍둥이 판다 루이바오·후이바오삼성물산 리조트부문 에버랜드는 이달 중순 중국으로 떠나는 쌍둥이 …",
+  "ts": "2026-12-08T08:47:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881898&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "알고 보니 '부산 사나이'? 화제의 한국인들 정체 나왔다",
+  "summary": "최근 일본에서 도랑에 빠진 차량을 한국인 남성들이 힘을 모아서 빼내 주는 영상이 화제가 됐는데 이들의 정체가 밝혀졌다고요?네, 최근 일본 홋카이…",
+  "ts": "2026-12-08T08:03:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881897&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"날지도 못하고\"…'울퉁불퉁 덩어리 발' 비둘기 사연",
+  "summary": "지하철 1호선 객실에서 비둘기 한 마리가 발견됐는데 이 비둘기가 날지 못하는 상태였다고요?최근 온라인 커뮤니티에는 이 서울 지하철 1호선 객실에…",
+  "ts": "2026-12-08T07:57:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882133&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "뉴욕증시, 일제히 하락…기술주 약세 테슬라 10.4%↓",
+  "summary": "▲ 뉴욕증권거래소7일 미국 뉴욕 증시는 테슬라와 엔비디아 등 대형 기술주 약세 속에 주요 지수가 일제히 하락했습니다.뉴욕증권거래소에서…",
+  "ts": "2026-12-08T08:40:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882135&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"중국 정부·엔비디아 비공개 합의 활용…중국 기업, 미 수출규제 우회\"",
+  "summary": "▲ 청문회 임하는 젠슨 황 엔비디아 CEO엔비디아가 이스라엘 반도체 기업 멜라녹스의 기술을 미국으로 이전하지 않겠다고 중국과 비공개 …",
+  "ts": "2026-12-08T08:40:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881901&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"144시간째 피아노 연주 중\"…기네스 기록 도전하는 산타",
+  "summary": "선물 나눠주느라 바쁠 산타클로스가 이번에는 피아노 앞에 앉았습니다.일주일 동안 겨우 12시간만 잠을 자며 세계 기록에 도전 중이라고 하네요.영국…",
+  "ts": "2026-12-08T08:01:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881900&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "도로 위에 포개진 두 차량…앞차 들이받더니 갑자기 '후진'?",
+  "summary": "검은색 SUV 한 대가 은색 승합차 위에 아슬아슬하게 올라타 있습니다.마치 두 자동차가 포개진 듯 황당한 모습이죠.중국 허베이성의 한 도로에서 …",
+  "ts": "2026-12-08T07:59:00+09:00"
  }
 }
