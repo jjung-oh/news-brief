@@ -1,22 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878594&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "미 11월 고용, 예상 밖 6천 명 감소…실업률은 소폭 하락",
-  "summary": "▲ 미 텍사스주 댈러스의 한 고용박람회미국의 11월 고용이 늘어날 거라는 시장 예상과 반대로 감소세로 돌아섰다는 발표가 나왔습니다.다…",
-  "ts": "2026-12-04T23:48:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878583&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"산타의 서울 도착 시간은?\" 북미항공사령부, '산타 추적' 앱 열어",
-  "summary": "▲ 산타클로스북미항공우주방위사령부(NORAD·North American Aerospace Defense Command)가 산타클로스의…",
-  "ts": "2026-12-04T22:46:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878580&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "아프리카 보츠와나서 코끼리 41마리 폐사…\"급수시설 손상 의심\"",
-  "summary": "▲ 보츠와나 초베 국립공원의 코끼리들아프리카 남부 보츠와나의 야생동물 보호구역에서 코끼리가 집단 폐사해 당국이 원인 조사에 나섰습니다…",
-  "ts": "2026-12-04T22:41:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878604&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
@@ -2800,5 +2782,23 @@
   "title": "AI가 흔드는 암호 체계…미국은 \"연구 멈춰라\" 요청까지",
   "summary": "인공지능의 발전은 인터넷 보안의 근간까지 뒤흔들고 있습니다. 미국 정부가 AI 빅테크 기업들에 암호 연구를 일시 중단하도록 요청한 것으로 알려졌는데요.",
   "ts": "2026-12-07T21:10:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881823&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "한 총리, 경북 저수지 토사유실에 \"주민 신속 대피\" 긴급 지시",
+  "summary": "▲ 둑 유실 우려가 있는 경북 영덕군 남정면 회동저수지한성숙 국무총리는 7일 경상북도 영덕군 회동저수지에서 발생한 토사 유실과 관련해…",
+  "ts": "2026-12-07T23:13:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881825&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "용인 기흥구 상가건물서 불…'대응 1단계' 진화 중",
+  "summary": "▲ 용인 화재 현장오늘 밤 8시 58분쯤 경기 용인시 기흥구 언남동의 2층짜리 상가건물 1층 철물점에서 불이 났습니다.소방 당국은 인…",
+  "ts": "2026-12-07T23:20:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881833&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "'가능한 사랑' 전도연, 한국 첫 골든글로브 여우주연상 후보",
+  "summary": "▲ '가능한 사랑' 전도연이창동 감독의 넷플릭스 영화 '가능한 사랑'이 미국의 영화·방송계 권위 있는 시…",
+  "ts": "2026-12-07T23:33:00+09:00"
  }
 }
