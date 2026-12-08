@@ -1,34 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879142&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "국민의힘 \"'허위공문서 작성' 고발\"…'연대 출신' 민주당 의원 \"동문 자랑스럽다\"",
-  "summary": "▲ 한준호 행정안전부 장관 후보자가 3일 인사청문회 준비 사무실이 마련된 서울 종로구 광화문 플래티넘 빌딩으로 출근하며 발언하고 있다…",
-  "ts": "2026-12-05T18:03:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879150&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "11번가 '7천 명' 넘게 개인정보 유출…외부 시스템 침입에 이름·번호 털려",
-  "summary": "▲ 11번가11번가에서 외부의 비정상적인 시스템 접근에 의한 판매자와 고객 개인정보 유출이 일어났습니다.11번가는 지난 3일 외부의 …",
-  "ts": "2026-12-05T18:17:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879143&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
-  "summary": "▲ 11번가11번가에서 외부의 비정상적인 시스템 접근에 의한 판매자와 고객 개인정보 유출이 일어났습니다.11번가는 지난 3일 외부의 …",
-  "ts": "2026-12-05T18:05:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879176&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "호르무즈서 미 전투기 추락…\"격추\" \"오인사격\" 엇갈려",
-  "summary": "▲ 미 공군 F-16 전투기미군의 F-16 전투기 1대가 4일 호르무즈 해협 상공에서 추락했습니다.이란군을 통합 지휘하는 하탐 알안비…",
-  "ts": "2026-12-05T18:35:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879132&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "대마도 몰린 한국인 원정대에…마운자로 제조사도 경고",
-  "summary": "비만 치료제 마운자로 제조사가 한국인들의 일본 '원정 구매' 열풍 탓에 현지 당뇨병 환자들이 의약품을 공급받기 어려워질 수 있다고…",
-  "ts": "2026-12-05T18:30:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879134&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "오늘의 SBS 8뉴스 예고 (12월 5일)",
@@ -3352,5 +3322,65 @@
   "title": "AI 열풍에 글로벌 완성차 '반도체 대란' 재발 우려",
   "summary": "▲ 미국 조지아주 메타 데이터센터 인공지능 열풍으로 전 세계 자동차 제조업체들이 반도체 부족 사태가 재발하는 것을 막기 위해 총력전을…",
   "ts": "2026-12-08T16:18:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883554&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "민주당, 조희대 탄핵안 처리 시점 고심…강경파는 \"즉시 의결\"",
+  "summary": "▲ 더불어민주당의 조희대 대법원장 탄핵소추안 보고를 위해 8일 국회에서 열린 의원총회에서 의원들이 관련 문서를 보고 있다.민주당이 오…",
+  "ts": "2026-12-08T18:50:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883553&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "혁신당, '조희대 탄핵안 내일 발의' 민주당에 \"본회의서 신속 의결해야\"",
+  "summary": "▲ 지난달 30일 국회에서 열린 '조희대 대법원장 탄핵소추 제정당 공동추진단 회의'에서 조국혁신당 김형연 공동추진단장이…",
+  "ts": "2026-12-08T18:49:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883497&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[단독] '스토킹 검거' 공무원, 3년 새 87.6% 늘어…전체 증가율 웃돌아",
+  "summary": "▲ 자료화면스토킹처벌법 위반 혐의로 검거된 공무원이 2022년 89명에서 2025년 167명으로 3년 새 87.6% 증가한 것으로 파…",
+  "ts": "2026-12-08T18:22:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883486&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "국민의힘, 민주당 조희대 탄핵안 공개에 \"모두 궤변…민심 회초리가 답\"",
+  "summary": "▲ 8일 국회에서 열린 국민의힘 원내대책회의에 이재명 정권을 규탄하는 팻말이 놓여 있다.국민의힘은 오늘 민주당이 의원총회 생중계를 통해 공개한 조희대 대법원장 탄핵소추안에 대해 \"처음부터 끝까지 궤변\"이라며 \"민심의 회초리가 답\"이라고 맹비난했습니다.국민의힘은 절대 과반 의석을 가진 민주당이 탄핵소추안을 내고 본회의 의결을 강행할 경우 현재 진행하고 있는 장외 집회에 더해 대응할 수 있는 모든 방안을 검토하겠다고 밝혔습니다.장동혁 대표는 이날 민주당 의원총회 종료 직후 페이스북에 글을 올려 \"탄핵에 이를 중대한 헌법 위반은 커녕 사",
+  "ts": "2026-12-08T18:12:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883562&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "수도권 대중교통 출퇴근 72→65분…광역버스는 100% 친환경차",
+  "summary": "▲ 8일 세종시 세종국책연구단지에서 '제2차 대도시권 광역교통기본계획 변경안'과 '제5차 대도시권 광역교통시행계…",
+  "ts": "2026-12-08T18:56:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883555&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "서울 주요 지역 약세·금리 상승에 아파트 분양 전망 하락",
+  "summary": "서울 주요 지역 아파트값 약세와 대출 금리 상승 영향으로 주택사업자들의 아파트 분양 전망이 악화했습니다.8일 주택산업연구원이 주택사업자를 대상으…",
+  "ts": "2026-12-08T18:52:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883511&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[속보] 현대카드, 해킹으로 가맹점주 개인정보 80여만 건 유출",
+  "summary": "▲ 현대카드현대카드는 가맹점주 개인정보 약 80만 건이 외부로 유출된 정황을 확인했다고 8일 밝혔습니다.최근 금융권을 강타한 일련의 …",
+  "ts": "2026-12-08T18:47:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883170&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "오늘의 SBS 뉴스헌터스 예고 (12월 8일)",
+  "summary": "오늘 <SBS 뉴스헌터스>에서는▶ 이슈빡 - 꼬리에 꼬리 무는 의혹...한준호, 청문회 넘을까▶ 사건Why1. 프로축구 선…",
+  "ts": "2026-12-08T18:52:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883556&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "말레이시아, 미얀마 난민 본국 2차 송환…1,450명 보내",
+  "summary": "▲ 말레이시아 말레이반도 서부 페락주 루뭇 해군기지에서 송환되는 미얀마 난민들이 미얀마 해군 함정에 타는 모습최근 미얀마 정부의 소수…",
+  "ts": "2026-12-08T18:54:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883317&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[머그 인사이트] 의결권 80% 쥔 머스크도 못 합친 이유… 테슬라·스페이스X 합병 무산",
+  "summary": "현지시간 12월 7일,테슬라 주가가 전 거래일보다 10.4% 내린 368달러로 마감했습니다. 원인은 개장 전 공개된 공시에 있었습니다.테슬라와 스페이스X가 합병 협상을 끝내기로 한 겁니다.성사됐다면 역사상 최대 규모였을 합병, 협상을 공식화한 지 48일 만에 무산됐습니다.",
+  "ts": "2026-12-08T18:10:00+09:00"
  }
 }
