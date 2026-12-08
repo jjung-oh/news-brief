@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879366&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\"",
-  "summary": "▲ 5일 카타르 도하 포럼에 참석한 아바스 아라그치 이란 외무장관미국과 이란 사이에서 중재 역할을 해온 카타르에서 열린 국제회의에서 …",
-  "ts": "2026-12-06T06:28:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879365&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "백악관, 젠슨 황 의회 출석 전 '지침' 제공…\"발언 신중히\"",
-  "summary": "▲ 젠슨 황 엔비디아 최고경영자미국 백악관이 국가 안보 논란에 휩싸인 젠슨 황 엔비디아 최고경영자의 의회 출석을 앞두고 황 CEO 측…",
-  "ts": "2026-12-06T06:24:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879375&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "곳곳 빗길 교통사고…\"사탕이다\" 남부엔 우박",
@@ -3682,5 +3670,71 @@
   "title": "베선트 미국 재무장관 \"이란이 보복 공격한다면 파괴적 대응\"",
   "summary": "▲ 스콧 베선트 미국 재무장관이 8일 워싱턴DC 재무부 청사에서 기자회견하고 있다.스콧 베선트 미국 재무장관이 8일 이란 정권의 자금…",
   "ts": "2026-12-09T04:25:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883873&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "투포환 1등? 수학경시 입상?…\"수상 내역 없다\"",
+  "summary": "한준호 행정안전부 장관 후보자의 경력 부풀리기 논란이 학력을 넘어 학창시절 수상 경력으로까지 번지고 있습니다. 본인이 밝혔던 투포환 대회 1위 이력은 저희 취재 결과 당시 기록 어디에서도 찾을 수 없었고, 수학경시대회 입상 이력도 공식 기록으로는 확인되지 않았습니다.박찬범 기자입니다.",
+  "ts": "2026-12-09T06:27:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883871&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "촉법소년 14세→13세 미만으로…73년 만에 하향",
+  "summary": "정부가 형사처벌을 할 수 없는 촉법소년의 기준을 만 14살 미만에서 만 13살 미만으로 1살 낮추기로 했습니다. 처벌을 받지 않는 나이라는 것을…",
+  "ts": "2026-12-09T06:23:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883866&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"조희대 탄핵안 이번 주 신속 처리\"…오늘 발의",
+  "summary": "민주당이 오늘 조희대 대법원장 탄핵소추안을 국회 본회의에 보고하고 이번 주 안에 표결하겠다고 밝혔습니다. 재적 과반인 민주당 의석 수만으로도 가결시킬 수 있고, 그렇게 되면 대법원장 직무는 즉시 정지됩니다.오늘 첫 소식, 김헤민 기자가 보도합니다.",
+  "ts": "2026-12-09T06:09:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883884&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
+  "summary": "광주 국가 AI 데이터센터가 해킹을 당한 사실이 뒤늦게 확인됐습니다. 이 시설을 관리하는 NHN클라우드는 일주일 동안 해킹 당한 줄을 몰랐고, …",
+  "ts": "2026-12-09T06:34:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883872&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[단독] LG에 해커 협박 편지…데이터 인질로 '돈 요구'",
+  "summary": "최근 LG 그룹을 공격한 해커가 남긴 협박편지를 저희가 단독으로 입수했습니다. 회사 전산 시스템을 쓸 수 없게 됐다는 메시지와 함께 협상을 요구하는 듯한 내용도 함께 담겼습니다.홍영재 테크전문기자가 취재했습니다.",
+  "ts": "2026-12-09T06:25:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883875&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "태양광 패널도 차량도 '와장창'…우박 피해 속출",
+  "summary": "지난 주말 제주도에 쏟아진 우박에 가축을 키우는 축사와 비닐하우스, 태양광 패널까지 시설물 피해가 속출했습니다. 태양광 같은 일부 시설은 제주도의 복구 지원 대상이 아니라 더 막막한 상황이라고 합니다.JIBS 정용기 기자입니다.",
+  "ts": "2026-12-09T06:37:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883874&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "택시 추돌로 승용차 전도…묵호항 어판장 화재",
+  "summary": "오늘 새벽 인천공항고속도로에서 택시가 승용차를 들이받아 1명이 다쳤습니다. 동해 묵호항에서는 어판장에 불이 나 1시간 20여분 만에 진화됐습니다…",
+  "ts": "2026-12-09T06:29:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883867&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "강원 대설특보 확대..모레까지 최대 70cm",
+  "summary": "밤사이 강원 산지에 많은 눈이 내리면서 대설특보 지역이 확대됐습니다. 오늘 시간당 1~3cm의 강한 눈이 예보돼 있고, 눈은 모레까지 계속 내릴…",
+  "ts": "2026-12-09T06:13:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883865&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[모닝와이드] 오늘의 주요뉴스",
+  "summary": "1. \"조희대 탄핵소추안 오늘 발의\"...이번 주 처리민주당이 조희대 대법원장의 탄핵 사유 6가지를 생중계로 공개했습니다. 어젯밤에는 비공개 최고위원회의를 열고, 오늘 탄핵소추안을 발의해서 이번 주 안에 처리하기로 결정했습니다.2.",
+  "ts": "2026-12-09T06:06:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883870&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"앨리스 황 회사 전·현직 임원들, 중국 정보기관 접촉\"",
+  "summary": "젠슨 황 엔비디아 최고경영자 스캔들의 핵심 연결고리인 싱가포르 기업, 메가스피드에서 전·현직 임직원 다수가 중국 정보기관과 접촉해 온 정황이 추…",
+  "ts": "2026-12-09T06:18:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883869&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "독일 극우당, 나치 이후 전면 부상…첫 주정부 집권",
+  "summary": "독일에서 극우 정당이 2차 세계대전 이후 처음으로 독일 주정부 집권에 성공했습니다. 기성 정당에서 이탈표가 나온 것으로 확인되면서 그동안 극우 …",
+  "ts": "2026-12-09T06:15:00+09:00"
  }
 }
