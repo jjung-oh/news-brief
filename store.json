@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880071&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "76세 슈머, 마지막 2년은 '트럼프 견제'에 올인?",
-  "summary": "▲ 척 슈머 미국 민주당 연방 상원 원내대표미국 민주당 연방 상원을 이끌어온 척 슈머 원내대표가 2028년 대선과 함께 치러지는 상원…",
-  "ts": "2026-12-06T23:59:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880070&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이란 여성, 드디어 오토바이 면허…단, '헬멧 속 히잡'",
-  "summary": "▲ 이란 수도 테헤란 북부의 한 도로에서 오토바이를 탄 여성이란 여성들이 사상 처음으로 오토바이 운전면허를 신청할 수 있게 됐다고 이…",
-  "ts": "2026-12-06T23:56:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880088&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "대문자로 쏟아낸 트럼프 \"금리 대폭 내려라\"…시장은 '인상 100%'",
@@ -4438,5 +4426,77 @@
   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"",
   "summary": "▲ 도널드 트럼프 미국 대통령도널드 트럼프 미국 대통령이 연방준비제도의 기준금리 결정을 앞두고 연준 이사들에게 직접 이메일을 보내 미…",
   "ts": "2026-12-09T22:48:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885776&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"쓰레기 탄핵안, 100% 기각될 것\"…총력 투쟁",
+  "summary": "이에 국민의힘은 사법부를 겨냥한 폭동이라며 강하게 반발했습니다. 탄핵안이 통과된다면 헌법재판소 앞까지 도보 행진을 하는 등 총력 투쟁에 들어가겠다고 예고했습니다.이어서 장민성 기자의 보도입니다.",
+  "ts": "2026-12-10T00:07:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885775&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "조희대 대법원장 탄핵안 발의…\"10일 표결\"",
+  "summary": "민주당과 진보4당이 오늘 조희대 대법원장에 대한 탄핵소추안을 공동 발의했습니다. 헌정 사상 두 번째이지만 실제 탄핵안이 통과되는 첫 사례가 될 것으로 보입니다.첫 소식, 전연남 기자입니다.",
+  "ts": "2026-12-10T00:04:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885784&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "거리에 풀리는 AI안경…부정행위·사생활 대책은?",
+  "summary": "최근 시험부정 문제와 맞물려서 스마트 안경 논란이 뜨겁습니다. 구글과 삼성전자가 함께 신제품을 내놨는데, 온갖 첨단기술이 들어간 만큼 사생활 침해가 될 수 있다는 걱정도 나옵니다.홍영재 테크전문기자입니다.",
+  "ts": "2026-12-10T00:33:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885812&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "구로구 공장 화재로 50여 명 대피…1시간여만에 완진",
+  "summary": "▲ 구로구 공장 화재 현장어제 오후 5시 55분쯤 서울 구로구 구로동 캔두원 공장 인근에서 불이 났습니다.이 불로 50여 명이 대피했…",
+  "ts": "2026-12-10T01:31:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885800&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "철도 노사, 오늘 총파업 유보… 교섭 끝에 쟁점 합의",
+  "summary": "▲ 서울 구로구 한국철도공사 구로차량기지에 차량들이 세워져 있다.오늘 오전 9시로 예고됐던 철도노조의 총파업이 유보됐습니다.코레일과 …",
+  "ts": "2026-12-10T00:40:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885783&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "진료 지침도 없이 '먹는 임신중지약' 첫 허가",
+  "summary": "국내에서 먹는 임신중지약의 수입과 판매가 정식 허가됐습니다. 내년 1분기부터 병원 처방이 가능해질 것으로 보이는데, 아직 법적 기반이 마련되지 않은 상태에서 약이 먼저 도입되면서 우려의 목소리도 함께 나오고 있습니다.정경윤 기자입니다.",
+  "ts": "2026-12-10T00:29:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885782&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "[단독] \"지인에게 빌려준 5천만 원\"…주주명부 봤더니",
+  "summary": "한준호 행정안전부 장관 후보자의 학력의혹에 이어 또 다른 의혹을 SBS가 포착했습니다. 한 후보자가 지인의 사정이 어려워 5천만 원을 빌려줬다고…",
+  "ts": "2026-12-10T00:26:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885780&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "눈·비 더 온다…'겨울 장마' 12월 강수량 역대 2위",
+  "summary": "앞서 들으신 것처럼 강원 산지에는 또다시 폭설이 예보됐습니다. 전국에 내리는 비도 이어지는데 이례적인 겨울 장마가 계속되면서 12월 강수량 역대 2위를 기록했습니다.정구희 기상·과학전문기자입니다.",
+  "ts": "2026-12-10T00:17:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885778&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "강원 60㎝ 폭설에 차량 '엉금엉금'…습설 피해 주의",
+  "summary": "강원 산지에 대설특보가 내려진 가운데 어제부터 오늘까지 최고 60cm가 넘는 폭설이 내렸습니다. 다행히 눈은 대부분 산지에 내려 큰 피해는 없었는데, 운전자들이 불편을 겪기도 했습니다.보도에 조재근 기자입니다.",
+  "ts": "2026-12-10T00:15:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885777&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "조희대는 묵묵부답…탄핵안 헌재 인용 가능성은?",
+  "summary": "이와 관련해 조희대 대법원장은 아무 말도 하지 않았습니다. 법조계에서는 이번 탄핵 소추안을 두고 대법원장이 파면이 될 만큼 중대한 법 위반인지 의문을 제기하고 있습니다.박예린 기자의 보도입니다.",
+  "ts": "2026-12-10T00:13:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885786&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "코레일 노사 잠정합의안 도출…오늘 예정된 파업 유보",
+  "summary": "총파업 예고일을 하루 앞뒀던 철도노조가 코레일 사측과 잠정합의안을 도출했습니다.노사는 핵심 쟁점이었던 안전인력 충원, 승진제도 개선, 숙소와 처…",
+  "ts": "2026-12-10T00:56:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885781&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "일본 치과서 총격 2명 사망…용의자는 85세 한국 남성",
+  "summary": "일본 히로시마의 한 치과 의원에서 총격 사건이 발생해 2명이 현장에서 숨졌습니다. 용의자는 이 지역에 거주하는 한국 국적의 80대 남성으로 밝혀졌습니다.도쿄에서 문준모 특파원입니다.",
+  "ts": "2026-12-10T00:22:00+09:00"
  }
 }
