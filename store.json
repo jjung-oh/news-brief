@@ -1,34 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881924&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "앤트로픽 CEO \"중국 동참 없이 미국만 AI 개발 일시 중단해선 안돼\"",
-  "summary": "▲ 다리오 아모데이 엔트로픽 최고경영자'인공지능 개발 속도조절론'을 펼쳤던 다리오 아모데이 앤트로픽 최고경영자가 중국이…",
-  "ts": "2026-12-08T03:49:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881923&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
-  "summary": "▲ '가능한 사랑' 전도연영화 '가능한 사랑' 주연 배우 전도연이 한국 배우 가운데 최초로 미국 골든글로…",
-  "ts": "2026-12-08T03:48:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881918&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "빅터차 \"G20서 미중정상 북한 관련 논의할 것\"",
-  "summary": "▲ 기조연설하는 빅터 차오는 14∼15일 미국 플로리다주 마이애미에서 열리는 주요 20개국 정상회의에서 도널드 트럼프 미국 대…",
-  "ts": "2026-12-08T03:16:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881917&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "젤렌스키 \"러, 전장서 최근 몇 년 만에 가장 약한 상태\" 압박 강화 촉구",
-  "summary": "▲ 볼로디미르 젤렌스키 우크라이나 대통령젤렌스키 우크라이나 대통령이 현지시간 7일 러시아가 전장에서 약해진 상태라고 평가하고 국제사회…",
-  "ts": "2026-12-08T03:16:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881916&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "4천조 테슬라·스페이스X 합병 무산…'머스크 제국' 제동",
-  "summary": "▲ 일론 머스크 테슬라·스페이스X 최고경영자일론 머스크가 이끄는 전기차 업체 테슬라와 항공우주 기업 스페이스X 간의 초대형 인수·합병…",
-  "ts": "2026-12-08T03:12:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881942&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "정청래 '사과 요구'에 김민석 \"적극 수용\"",
@@ -4594,5 +4564,17 @@
   "title": "광화문 스타벅스 24년 만에 폐점…저가 커피 약진",
   "summary": "커피 체인 스타벅스가 서울 광화문 한복판에 20년 넘게 지켜왔던 매장 문을 닫습니다. 오래 영업한 스타벅스 매장이 속속 사라지고 있는데, 반면 …",
   "ts": "2026-12-11T00:41:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887847&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "경부고속도로 서울 방향서 차량 3대 추돌…1명 경상",
+  "summary": "▲ 서울 서초구 경부고속도로 교통사고 현장어제 저녁 7시 45분쯤 서울 서초구 경부고속도로 서울 방향에서 버스와 승용차 등 차량 3대…",
+  "ts": "2026-12-11T02:43:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887846&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "안산서 택시·배달 오토바이 교통사고…10대 배달기사 중상",
+  "summary": "어젯밤 9시 10분쯤 경기 안산시 상록구의 한 교차로에서 택시와 배달 오토바이가 부딪혔습니다.이 사고로 오토바이를 몰던 10대 남성이 크게 다쳐…",
+  "ts": "2026-12-11T02:41:00+09:00"
  }
 }
