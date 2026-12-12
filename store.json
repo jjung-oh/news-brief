@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885752&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "일본 \"북, 탄도미사일 최소 2발 발사…일 EEZ 밖 낙하\"",
-  "summary": "▲ 북한, 탄도미사일 발사 일본 방위성은 오늘 북한에서 탄도미사일 최소 2발이 발사됐다고 발표했습니다.교도통신과 니혼게이자이신문 오후…",
-  "ts": "2026-12-09T22:51:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885751&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"",
-  "summary": "▲ 도널드 트럼프 미국 대통령도널드 트럼프 미국 대통령이 연방준비제도의 기준금리 결정을 앞두고 연준 이사들에게 직접 이메일을 보내 미…",
-  "ts": "2026-12-09T22:48:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885776&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "\"쓰레기 탄핵안, 100% 기각될 것\"…총력 투쟁",
@@ -3634,5 +3622,11 @@
   "title": "파타야 콘도서 한국인 여성 시신 발견…태국 경찰, 한국인 남성 체포",
   "summary": "▲ 호텔 객실 (위 사진은 기사 내용과 관련이 없습니다.)태국 휴양지인 파타야의 한 콘도에서 한국인으로 추정되는 여성이 숨진 채 발견…",
   "ts": "2026-12-12T21:59:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890105&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "양천구서 둔기 들고 고등학교 침입한 20대 구속영장 신청",
+  "summary": "▲ 양천경찰서서울 양천구 한 고등학교에 20대 졸업생이 둔기를 들고 침입했다가 경찰에 붙잡혔습니다.세종의 한 중학교에서 흉기 난동으로…",
+  "ts": "2026-12-12T22:29:00+09:00"
  }
 }
