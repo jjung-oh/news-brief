@@ -1,10 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887862&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "우르르 달려와 침착한 처치…'양복 차림' 남성들 정체?",
-  "summary": "빗속 교통사고 현장에서 다친 운전자를 도운 양복 차림의 남성들의 정체가 화제가 되고 있다고요?비 오는 지난 7일 밤, 부산 해운대구의 한 교차로…",
-  "ts": "2026-12-11T07:52:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887852&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "[글로벌 마켓시황] 3대 지수 3% 안팎 급락…데이터센터 투자에 제동",
@@ -16,12 +10,6 @@
   "title": "\"어머니 위해서\" 딸 부탁에…너도나도 '인증샷' 효도",
   "summary": "어머니를 위한 딸의 특별한 부탁에 시민들이 대신 발 벗고 나섰다고요?지난 화요일 SNS에는 서울 지하철역에 걸린 어머니의 시를 사진으로 찍어달라…",
   "ts": "2026-12-11T08:03:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887863&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "비 오는 새벽 4시 '오픈런'…이유는 '장난감'?",
-  "summary": "어제 새벽 비까지 내렸는데 맥도날드 일부 매장 앞에 긴 줄이 늘어섰다고요? 무슨 일이죠?일본 애니메이션의 인기 캐릭터인 '치이카와'…",
-  "ts": "2026-12-11T07:56:00+09:00"
  },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887867&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
@@ -2704,5 +2692,11 @@
   "title": "\"사람 죽였다\" 신고 후 꺼진 전화…30여 명 출동했더니",
   "summary": "경찰에 사람을 죽였다는 신고가 접수됐습니다.경찰이 30여 명 출동했는데 알고 보니 허위 신고였습니다.이렇게 소동을 일으킨 이유는 더 황당한데요.…",
   "ts": "2026-12-14T07:10:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890892&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "서울 공립초에 '112 비상벨' 생긴다…\"학교 안전 강화\"",
+  "summary": "내년부터 서울 모든 공립초 돌봄교실에 경찰과 연결되는 비상벨이 설치됩니다.서울시교육청은 학교 안전을 강화하기 위해 공립초등학교 567곳에 비상벨…",
+  "ts": "2026-12-14T07:52:00+09:00"
  }
 }
