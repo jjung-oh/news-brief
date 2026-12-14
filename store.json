@@ -1,28 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889558&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
-  "summary": "▲ 사우디아라비아의 공습을 받은 예멘예멘의 친이란 후티 반군이 11일 사우디아라비아 주도 연합군의 공습으로 자신들이 장악한 예멘 곳곳…",
-  "ts": "2026-12-12T04:06:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889556&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전 동의\"…크렘린 \"푸틴 제안\"",
-  "summary": "▲ 블라디미르 푸틴 러시아 대통령도널드 트럼프 미국 대통령은 11일 블라디미르 푸틴 러시아 대통령이 연말 연초 두 차례 우크라이나 전…",
-  "ts": "2026-12-12T04:02:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889570&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "서울 양천구 목동 아파트서 불…주민 30여 명 대피",
-  "summary": "▲ 서울 양천구 목동 화재 현장오늘 새벽 0시 10분쯤 서울 양천구 목동에 있는 15층짜리 아파트 9층에서 불이 났습니다.다행히 다친…",
-  "ts": "2026-12-12T05:09:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889568&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
-  "summary": "▲ 2026년 국제축구연맹 북중미 월드컵대형 온라인 동영상 서비스 넷플릭스가 2030년과 2034년 국제축구연맹 월드컵 중계권을 따냈…",
-  "ts": "2026-12-12T04:28:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889565&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "범여권에서도 사퇴 요구…'부적합' 응답 54%",
@@ -2836,5 +2812,29 @@
   "title": "중국 '얕은 지진'에 62명 숨져…눈·한파에 구조 난항",
   "summary": "중국 서북부 간쑤성에서 어제 새벽, 규모 5.8의 지진이 일어나 60명 넘는 사망자가 발생했습니다. 지진에 취약한 주택 구조 탓에 인명피해가 컸는데, 눈까지 내리면서 구조를 어렵게 하고 있습니다.베이징에서 최고운 특파원입니다.",
   "ts": "2026-12-15T01:42:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892867&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "NASA·미 에너지부 등 80여 곳 무더기 AI해킹…\"MS 취약점 악용\"",
+  "summary": "▲ 해킹미국 항공우주국부터 에너지부까지 미국 내 크고 작은 기관이 인공지능을 활용한 해킹 피해를 보았습니다.로이터 통신은 현지시간 1…",
+  "ts": "2026-12-15T04:33:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892864&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "트럼프 \"관세로 호황\" 시진핑 \"보호주의 안돼\"…G20 첫날 신경전",
+  "summary": "▲ G20 정상회의 참석한 트럼프 대통령과 시진핑 주석도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 주요 20개국 정상회의 무대…",
+  "ts": "2026-12-15T04:21:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892835&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "콜롬비아서 총격으로 13명 사망…정부, 배후로 반군단체 지목",
+  "summary": "▲ 콜롬비아 총격 현장에서 발견된 탄피콜롬비아 남서부 카우카주 파디야에서 무장 괴한들의 총격으로 13명이 숨졌습니다.현지시간 14일 …",
+  "ts": "2026-12-15T04:05:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892829&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "푸틴, G20서 \"우크라 침공 아냐\" 강변…트럼프 띄우며 밀착 과시",
+  "summary": "▲ G20 회의장에 화상으로 참석한 푸틴 러시아 대통령블라디미르 푸틴 러시아 대통령이 현지시간 14일 주요 20개국 회의에서 서방의 …",
+  "ts": "2026-12-15T03:22:00+09:00"
  }
 }
