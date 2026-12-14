@@ -1,34 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889502&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"마크롱·올트먼·해리 왕자…유명 인사 여권 정보 유출\"",
-  "summary": "▲ 영국 해리 왕자 부부에마뉘엘 마크롱 프랑스 대통령과 찰스 3세 영국 국왕의 차남 해리 왕자, 샘 올트먼 오픈AI 최고경영자 등 전…",
-  "ts": "2026-12-11T22:15:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889519&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "일산 백석역 인근서 버스가 택시 추돌…인명 피해 없어",
-  "summary": "▲ 119, 구급차오늘 밤 9시 15분쯤 경기 일산시 백석동 백석역 인근에서 버스가 택시 후미를 추돌했습니다.이 사고로 다친 사람은 …",
-  "ts": "2026-12-11T23:49:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889518&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "평택제천고속도로서 주행 중이던 차량에 불…인명 피해 없어",
-  "summary": "▲ 119, 소방차오늘 밤 9시 45분쯤 경기 평택제천고속도로 제천 방향 평택분기점 부근에서 승용차에서 불이 났습니다.고속도로 3차로…",
-  "ts": "2026-12-11T23:47:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889509&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "경기 남양주서 SUV가 주차된 차량 추돌…\"면허 정지 수준\"",
-  "summary": "▲ 경기 남양주 호평동 사고 현장오늘 저녁 7시 반쯤 경기 남양주시 호평동의 한 사거리에서 주행 중이던 대형 SUV가 주차된 SUV를…",
-  "ts": "2026-12-11T22:51:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889506&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "전남광주 영암서 화물차랑 버스 추돌…1명 심정지",
-  "summary": "▲ 영암 교차로 추돌 사고 현장오늘 오후 5시 40분쯤 전남광주 영암군 영암읍 교동리 한 교차로에서 A 씨가 몰던 1t 화물차가 신호…",
-  "ts": "2026-12-11T22:25:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889530&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "전남광주서 도로로 넘어진 보행자와 차량 충돌…1명 사망",
@@ -2716,5 +2686,41 @@
   "title": "\"문이 열리지 않아\"…'얕은 지진' 피해 커진 이유",
   "summary": "오늘 새벽 중국 서북부 간쑤성에서 규모 5.8의 지진이 나 수십 명이 목숨을 잃었습니다. 흙으로 지은 집들이 많아 인명 피해가 컸습니다. 한파에 눈까지 내리며 구조는 난항을 겪고 있습니다.베이징 최고운 특파원입니다.",
   "ts": "2026-12-14T21:34:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892723&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "사다리차 사고로 멈춘 1호선 의정부∼창동, 단선으로 운행 재개",
+  "summary": "▲ 1호선 방학역 인근 철도 위 사다리차 전도 사고사다리차 사고로 전면 중단됐던 수도권 전철 1호선 의정부역∼창동역 구간의 열…",
+  "ts": "2026-12-14T22:24:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892745&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "러 \"동결 자산 우크라 지원 용납 못 해\"…EU 대사 불러 항의",
+  "summary": "▲ 러시아 동결자산을 보관 중인 유로클리어와 EU러시아 외무부가 현지시간 14일 자국 주재 유럽연합 대사를 불러 러시아 동결 자산을 …",
+  "ts": "2026-12-14T23:41:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892744&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "미중 정상회담 앞두고…중, 미국 반도체 기술 수출통제 반발",
+  "summary": "▲ 지난 5월 베이징서 회동한 미중 정상미국 마이애미에서 열릴 미중 정상회담을 앞두고 중국 정부가 미국 정부의 양자 컴퓨팅 및 첨단 …",
+  "ts": "2026-12-14T23:36:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892731&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "젤렌스키 \"미국 패트리엇 이어 나삼스도 공급 지연…수용 어려워\"",
+  "summary": "▲ 젤렌스키 우크라이나 대통령과 트럼프 미국 대통령볼로디미르 젤렌스키 우크라이나 대통령이 현지시간 14일 미국의 패트리엇에 이어 나삼…",
+  "ts": "2026-12-14T22:03:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892727&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "독일 유학 한국 청년, 베를린서 선로 추락 시민 구해",
+  "summary": "▲ 베를린 중앙역에서 선로에 추락한 현지 시민을 구조한 독일 유학생 최용현 씨독일에서 유학 중인 한국인 청년이 열차 선로에 추락한 남…",
+  "ts": "2026-12-14T21:59:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892722&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "앤트로픽 CEO \"AI가 인류 멸종시킬 위험 10%보다 훨씬 낮아\"",
+  "summary": "▲ 다리오 아모데이 앤트로픽 최고경영자다리오 아모데이 앤트로픽 최고경영자는 현지시간 13일 \"인공지능이 인류를 멸종시킬 위험은…",
+  "ts": "2026-12-14T21:56:00+09:00"
  }
 }
