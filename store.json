@@ -1,16 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889540&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "미 민주, 트럼프의 '틱톡 합의금 3억 달러 전용' 의혹 조사 착수",
-  "summary": "▲ '트럼프 개선문'에 반대하는 시위미국 민주당이 도널드 트럼프 대통령의 '틱톡 합의금 전용' 의혹에 대…",
-  "ts": "2026-12-12T01:43:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889539&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망",
-  "summary": "▲ 키이우 중심부 차량 폭발 현장우크라이나 정부기관과 외교공관이 있는 키이우 시내 중심부에서 11일 테러로 의심되는 차량 폭발이 발생…",
-  "ts": "2026-12-12T01:40:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889558&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
@@ -2782,5 +2770,71 @@
   "title": "러시아 국방부, 성탄절·새해 '6일 휴전' 발표",
   "summary": "▲ 푸틴 러시아 대통령과 젤렌스키 우크라이나 대통령러시아가 12월 25일 성탄절과 1월 러시아 정교회 성탄절을 포함해 총 6일간 우크…",
   "ts": "2026-12-15T00:08:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892817&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "이 대통령 \"3대메가 과감히 투자…규제 혁신으로 도전 문턱 낮춰야\"",
+  "summary": "▲ 이재명 대통령이 14일 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의에서 발언을 하고 있다.주요 20개국 정상회의 참석을 위해 미국 마이애미를 방문한 이재명 대통령은 14일 \"구조적 저성장을 극복하려면 마이애미가 지향하는 세 가지 가치인 '미래에 대한 투자와 혁신', '도전', '기회'에 주목해야 한다\"고 말했습니다.이 대통령은 이날 마이애미 도랄 리조트에서 열린 G20 정상회의 제1세션 발언을 통해 \"글로벌 금융위기 극복을 이끌었던 G20이 구조적 저성장 극복이라는 새로운 과제를 마주했다\"며 이같이 밝혔습니",
+  "ts": "2026-12-15T02:39:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892823&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "시진핑, 트럼프 면전서 \"무역 불균형 해법은 인위적 제한 아닌 협력 확대\"",
+  "summary": "▲ G20 정상회의 참석한 시진핑 중국 국가주석과 도널드 트럼프 미국 대통령미국 주요 20개국 정상회의에 참석한 시진핑 중국 국가주석…",
+  "ts": "2026-12-15T03:01:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892813&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망\"",
+  "summary": "▲ G20 개회사하는 트럼프도널드 트럼프 미국 대통령은 현지시간 14일 이란 전쟁과 우크라이나 전쟁을 끝내고 싶다고 밝혔습니다.트럼프…",
+  "ts": "2026-12-15T02:37:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892812&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "스페인 차기 정부 인수 절차에 극우 정당 복스 참여",
+  "summary": "▲ 페드로 산체스 총리와 알베르토 누녜스 페이호 국민당 대표가 14일 회담 중 악수하고 있다.스페인 차기 총리로 유력한 알베르토 누녜…",
+  "ts": "2026-12-15T02:35:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892811&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "'슈퍼 엘니뇨발' 뎅기열 확산…페루, 석달간 비상사태",
+  "summary": "▲ 페루의 한 주택에서 보건 요원이 뎅기열 확산을 막기 위해 모기 퇴치제를 살포하고 있다.남미 국가 페루와 에콰도르가 엘니뇨로 촉발된…",
+  "ts": "2026-12-15T02:30:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892807&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "유엔 인권최고대표 \"우크라 민간인 사망자, 6개월간 76% 급증\"",
+  "summary": "▲ 11일 러시아 공격을 받은 우크라이나 키이우 도심최근 6개월간 우크라이나 민간인 사망자 수가 작년 같은 기간에 비해 급증하는 등 …",
+  "ts": "2026-12-15T02:27:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892806&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "사우디 랜드마크 파이살리아 타워 인근서 폭발음·연기",
+  "summary": "▲ 사우디아라비아 리야드의 랜드마크인 알파이살리아 타워 사우디아라비아 수도 리야드의 랜드마크인 알파이살리아 타워 인근에서 현지시간 1…",
+  "ts": "2026-12-15T02:25:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892802&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "버넘, 시진핑과 첫 정상회담…\"AI·사이버안보 논의할 것\"",
+  "summary": "▲ G20 회의 참석 중인 앤디 버넘 영국 총리와 시진핑 중국 국가주석앤디 버넘 영국 총리는 현지시간 14일 시진핑 중국 국가주석과 …",
+  "ts": "2026-12-15T02:22:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892801&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "G20 정상들에 트럼프 이름 새긴 골프채 선물",
+  "summary": "▲ 14일 정상회의 개최 장소인 미국 플로리다주 마이애미의 '트럼프 내셔널 도럴' 골프클럽 부지에 주먹을 치켜든 도널드…",
+  "ts": "2026-12-15T02:21:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892798&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "G20 정상회의 미 마이애미서 개막…최대 관전 포인트는?",
+  "summary": "▲ 2026 주요20개국 정상회의 국가 정상들의 기념사진도널드 트럼프 미국 대통령이 주최하는 2026 주요20개국 정상회의가 현지시간…",
+  "ts": "2026-12-15T02:16:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892761&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "중국 '얕은 지진'에 62명 숨져…눈·한파에 구조 난항",
+  "summary": "중국 서북부 간쑤성에서 어제 새벽, 규모 5.8의 지진이 일어나 60명 넘는 사망자가 발생했습니다. 지진에 취약한 주택 구조 탓에 인명피해가 컸는데, 눈까지 내리면서 구조를 어렵게 하고 있습니다.베이징에서 최고운 특파원입니다.",
+  "ts": "2026-12-15T01:42:00+09:00"
  }
 }
