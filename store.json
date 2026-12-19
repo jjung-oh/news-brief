@@ -1,22 +1,4 @@
 {
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894696&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "[글로벌 마켓시황] 3대 지수 일제히 하락…오라클 깜짝 실적에도 '불안'",
-  "summary": "뉴욕증시부터 살펴보겠습니다.오라클의 깜짝 실적도 추가 금리 인상에 대한 시장의 불안을 잠재우지 못했습니다.미 증시 3대 지수가 일제히 하락한 가…",
-  "ts": "2026-12-16T07:52:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894708&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이상고온에 얼음 실종…겨울 축제들 '비상'",
-  "summary": "겨울 축제를 앞둔 지자체들이 요즘 애가 타고 있다고 하는데요.강원 평창송어축제위원회는 당초 내년 1월 1일로 예정됐던 축제 개막을 일주일 연기했…",
-  "ts": "2026-12-16T07:48:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894761&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "운전자 없는 '자율주행 택시'…'레벨4' 서울서 첫 운행",
-  "summary": "운전자가 없는 국산 자율주행 택시가 서울에서 운행을 시작했습니다. 미국과 중국에 이어서 세계에서 세 번째인데, 일단은 택시 1대로 시작해서 마포…",
-  "ts": "2026-12-16T07:43:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895944&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "\"지배자 아닌 동네 주민센터 역할 해야\"…이 대통령 당부에 재외공관 떠는 까닭 [취재파일]",
@@ -119,60 +101,6 @@
   "summary": "▲ 이 대통령, 19일 마이애미서 트럼프와 한미정상회담주요 20개국 정상회의 참석을 위해 미국 마이애미를 방문한 이재명 대통령이 18…",
   "ts": "2026-12-16T10:25:00+09:00"
  },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895174&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "청와대, 이 대통령 G20 발언 미실시에 \"입장 이미 충분히 개진\"",
-  "summary": "▲ 지난 14일 G20 정상회의에 참석한 이재명 대통령청와대는 15일 미국 마이애미에서 열린 주요 20개국 정상회의 이틀째 회의에서 …",
-  "ts": "2026-12-16T09:44:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895191&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이 대통령, 영국 총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
-  "summary": "▲ 2026 주요 20개국 정상회의 참석 중인 이재명 대통령과 앤디 버넘 영국 총리가 15일 미국 플로리다 마이애미 트럼프 내셔널 도…",
-  "ts": "2026-12-16T09:44:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895190&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이 대통령, EU 집행위원장에 \"한국 기업 순조로운 활동 지원 당부\"",
-  "summary": "▲ G20 정상회의 참석한 이재명 대통령주요 20개국 정상회의 참석을 위해 미국 마이애미를 방문한 이재명 대통령은 15일 우르즐라 폰…",
-  "ts": "2026-12-16T09:43:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895137&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "강신철 국방부장관, 미국서 CSIS 명예소장 만나 동맹현안 의견 교환",
-  "summary": "▲ 강신철 국방부 장관이 지난 14일 미국 워싱턴에서 존 햄리 미국 전략국제문제연구소 명예소장을 접견하고 있다.미국 워싱턴DC를 방문…",
-  "ts": "2026-12-16T09:29:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893218&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "\"이거 나잖아\" 직장인들 푹 빠졌다…현실 버티며 작은 행복 찾는 '치이카와'의 반전 [스프]",
-  "summary": "⚡ 스프 핵심요약귀여운 외모 뒤 살벌한 세계관: 치이카와는 일본 작가 나가노가 2020년부터 SNS에 연재한 만화입니다. 동글동글한 생김새와 달리 캐릭터들은 풀을 뽑아 돈을 벌고, 자격증 시험에 떨어지고, 동굴에서 살거나 목숨을 걸고 일하기도 합니다.직장인 감정을 대신하는 밈: 치이카와는 말을 거의 하지 않아 오히려 보는 사람이 자신의 감정을 대입하기 쉽습니다.",
-  "ts": "2026-12-16T09:01:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895020&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "[정치쇼] 김재섭 \"민주당, 대학생 시국선언이 '복붙'? 본인들도 '복붙'으로 독재 타도했나?\"",
-  "summary": "- 曺 탄핵은 나쁜 놈, 한준호는 한심한 놈...민심 부정적- 與 지지자라고 해서 비상식적 행위 받아들이진 않아- 曺 탄핵·韓 임명...李 정권몰락 가속화하는 트리거- 曺 탄핵을 與 마음대로...의석수로 밀어붙이는 깡패짓- 野 장외투쟁 한계? 尹 옹호 지도부 메신저 불신 문제- 의원직 총사퇴? 李 독재체제 완성에 고속도로 까는 일- 대학생 시국선언 경위 의심하는 與? 일상생활 가능한가- 한준호, 아이도 아는 '거짓말 나쁘다' 몰라...신뢰 문제- 한준호 장관, 李 수행실장·친명 외엔 임명 명분 없어- 행안부 장관 한준호? 혐의 지우",
-  "ts": "2026-12-16T08:52:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894958&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속받아\"",
-  "summary": "▲ 이재명 대통령과 클라우디아 셰인바움 멕시코 대통령이 15일 미국 플로리다 마이애미 트럼프 내셔널 도럴 리조트에서 열린 2026 주…",
-  "ts": "2026-12-16T08:06:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894957&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "이 대통령 \"한반도정세 진전 적기\"…시진핑에 '건설적 노력' 당부",
-  "summary": "▲ 미국 플로리다 마이애미에서 열리고 있는 2026 주요 20개국 정상회의에 참석 중인 이재명 대통령이 15일 시진핑 중국 국가주석과…",
-  "ts": "2026-12-16T08:05:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894956&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "김혜경 여사, 호주 총리 부인과 차담…\"양국 간 교류 더 활발해지길\"",
-  "summary": "▲ 김혜경 여사 회담장인 트럼프 내셔널 도럴 리조트에서 열린 앤소니 알바니지 호주 총리 부인인 조디 헤이든 여사와 차담회에서 기념 촬…",
-  "ts": "2026-12-16T08:03:00+09:00"
- },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896167&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
   "title": "코스피, 간신히 반등해 5천 선 사수 마감…코스닥 1% 하락",
@@ -244,24 +172,6 @@
   "title": "40년 써온 마우스·키보드 없는 시대 오나…오픈AI, 말로 조종하는 '스카이다이브' 공개",
   "summary": "▲ 오픈AI개인용 컴퓨터 사용의 표준이었던 키보드와 마우스 사용 체제를 대체할 차세대 음성 컴퓨터 제어 기능을 챗GPT 개발사 오픈A…",
   "ts": "2026-12-16T10:03:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894707&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "[친절한 경제] \"또 올랐네\" 기분 탓 아니었다…덜 올리는 대신 자주 올렸다?",
-  "summary": "수요일 친절한 경제 한지연 기자 나와 있습니다. 한 기자, 생필품 가격이 오르는 빈도가 늘고 있다고요? 생필품값이 한 번 오른 뒤에 다시 오르는 데까지 기간이 예년에는 15개월 걸렸다면 올해는 11개월로 줄어들었습니다.장 보다가 \"이거 또 올랐네\" 하신 적 있으시죠.기분 탓이 아니었습니다.한국은행 연구진이 한국소비자원 가격 자료로 마트에서 늘 사는 가공식품, 생활용품 183개를 들여다봤는데요.가격 인상 빈도, 그러니까 한 달 동안 값을 올린 상품 비율이 예년 평균은 6.6%였는데 올해는 1월부터 10월까지 평균 9.1%로 올라갔습니",
-  "ts": "2026-12-16T09:13:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895084&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
-  "summary": "▲ 코스피가 2.36% 하락해 5천 선을 간신히 지킨 지난 15일 서울 중구 하나은행 딜링룸 현황판에 코스피와 코스닥 지수가 표시되고…",
-  "ts": "2026-12-16T09:34:00+09:00"
- },
- "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892441&plink=RSSLINK&cooper=RSSREADER": {
-  "source": "SBS",
-  "title": "[AFTER 8 SPECIAL] 환자 호주머니 털어 81억 배당 잔치?…건보료까지 '줄줄' 대학병원의 두 얼굴",
-  "summary": "병원에서 처방받는 약값, 당연히 병원이 여러 업체를 경쟁시켜 최대한 합리적인 가격에 들여올 거라 생각하기 쉽습니다. 그런데 유명 사립 대학병원인 경희의료원이 학교 재단 지분을 절반 가까이 쥔 납품업체에 수년째 의약품 주문을 몰아주고, 정가나 다름없는 비싼 값에 약을 사들여 온 사실이 드러났습니다.",
-  "ts": "2026-12-16T09:02:00+09:00"
  },
  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896055&plink=RSSLINK&cooper=RSSREADER": {
   "source": "SBS",
@@ -3616,5 +3526,83 @@
   "title": "독일·사우디 등 8개국 \"호르무즈 상선 공격 중단하라\"",
   "summary": "▲ 8개국 외무장관 회의독일·프랑스·이탈리아·영국·이집트·파키스탄·사우디아라비아·튀르키예 등 8개국은 18일 호르무즈·바브엘만데브 해…",
   "ts": "2026-12-19T04:33:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900544&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "북, 유엔총회 북한인권결의안에 \"국가존엄 먹칠하는 모략문서\"",
+  "summary": "▲ 김선경 북한 외무성 부상이 28일 미국 뉴욕 유엔본부에서 열린 제81차 유엔총회에서 기조연설을 하고 있다북한은 유엔총회에서 인권침…",
+  "ts": "2026-12-19T09:24:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900543&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의",
+  "summary": "▲ 북한 조선노동당 중앙위원회 제9기 제3차 전원회의 확대회의가 지난 18일 김정은 국무위원장의 주재로 평양에서 소집됐다고 조선중앙통…",
+  "ts": "2026-12-19T09:23:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900466&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "트럼프, 한국 핵잠에 명확한 답변 없이 \"많은 일 해내고 있어\"",
+  "summary": "▲ 도널드 트럼프 미국 대통령 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 이재명 대통령을 바라보며 발언하고 있다.도널드 트럼프 미국 대통령은 현지시간 18일 한미 간 안보 현안인 핵잠수함 문제에 대한 질문에 답하는 과정에서 \"우린 많은 일을 해내고 있다\"고 말했습니다.트럼프 대통령은 이날 미 플로리다주 팜비치의 마러라고 리조트에서 열린 한미 정상회담에서 ' 임기 내 한국 잠수함에 미국 핵연료를 공급하게 되나'라는 기자의 질문을 받았습니다.트럼프 대통령은 이 질문에 \"난 한국인들을 사랑한다.",
+  "ts": "2026-12-19T07:58:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900538&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+  "summary": "▲ 13일 서울 시내 주유소 모습전국 주유소 기름값이 31주 연속 하락했습니다.서울 휘발유 평균 가격은 5주 연속 1천800원대를 기…",
+  "ts": "2026-12-19T09:14:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900551&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "용인 양돈농장서 불…돼지 6천700여 마리 폐사",
+  "summary": "▲ 화재 현장경기 용인의 한 양돈농장에서 한밤중에 불이 나 돈사 8개 동이 모두 타고 돼지 6천780여 마리가 폐사했습니다.오늘 새벽…",
+  "ts": "2026-12-19T09:36:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900539&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "월 1000만 원 벌면서…소득 숨겨 기초생활비 타낸 무속인",
+  "summary": "▲ 한 무속인이 염주를 쥐고있는 모습 매달 1천만 원 이상의 고수익을 얻고도 기초생활수급비를 챙긴 무속인이 1심에서 징역형의 집행유예…",
+  "ts": "2026-12-19T09:52:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900546&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "시흥 아파트서 한밤중 불…230여 명 대피",
+  "summary": "▲ 화재 현장오늘 새벽 0시 30분쯤 경기 시흥시 신천동의 한 주상복합아파트 3층에서 불이 났습니다.불은 외부로 개방된 필로티 공간의…",
+  "ts": "2026-12-19T09:26:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900495&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "과속하다 70대 숨지게 했는데 '무죄'…법원이 밝힌 반전",
+  "summary": "▲ 의정부지법 남양주지원전화 통화를 하며 과속하다 무단횡단하던 70대를 치어 숨지게 한 20대 여성 운전자가 무죄를 선고받았습니다.오…",
+  "ts": "2026-12-19T09:52:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899264&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "\"영원히 사랑하자\" 꽁꽁 잠갔는데…철거되는 남산 '사랑의 자물쇠', 돌려받을 수 있을까 [스프]",
+  "summary": "⚡ 스프 핵심요약20년 가까이 쌓인 남산 자물쇠: 남산 사랑의 자물쇠는 2006년 12월 처음 발견된 뒤 드라마와 예능을 통해 알려지며 큰 인기를 끌었습니다.",
+  "ts": "2026-12-19T09:00:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900463&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "'선박왕' 잡은 내부 고발자…홀로 싸운 15년 [뉴스토리]",
+  "summary": "역대 최대 4천억 체납 '선박왕'...15년 만에 백기체납 세금 3,938억 원! 개인 세금 체납 1위였던 '선박왕' 시도그룹 권혁 회장이 15년간 버텨온 체납 세금을 전액 납부하기로 했다.",
+  "ts": "2026-12-19T09:52:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900502&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "트럼프, 이 대통령과 골프회동 여부에 \"모르겠다…영부인이 잘쳐\"",
+  "summary": "▲ 이재명 대통령 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 도널드 트럼프 대통령에게 발언하고 있다.…",
+  "ts": "2026-12-19T08:38:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900501&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "트럼프 \"내년 김정은과 회동 잡힐 듯…남북정상 대화하면 좋아\"",
+  "summary": "도널드 트럼프 미국 대통령은 18일 내년 중 김정은 북한 국무위원장과 만날 수 있다고 밝혔습니다.트럼프 대통령은 이날 미 플로리다주 팜비치의 마…",
+  "ts": "2026-12-19T08:38:00+09:00"
+ },
+ "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900500&plink=RSSLINK&cooper=RSSREADER": {
+  "source": "SBS",
+  "title": "트럼프 \"한국, 공짜 군사지원 받아…무역적자 해결 못 하면 미군 철수\"",
+  "summary": "▲ 도널드 트럼프 미국 대통령이 18일 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 발언하고 있다.도널드 트럼프 미국 대통령은 18일 한국에 대해 \"오랫동안 미국으로부터 공짜 군사 지원을 받고 미국에 막대한 적자를 안겨주고 있다\"며 주한 미군 철수를 위협했습니다.트럼프 대통령은 이날 플로리다주 웨스트팜비치의 마러라고 리조트에서 이재명 대통령과의 한미 정상회담 자리에서 \"우리 관계는 좋지만, 지금은 미국이 한국에 막대한 무역적자를 기록하고 있기 때문에 불공정한 관계\"라며 이같이 말했습니다.트럼프 대통령의",
+  "ts": "2026-12-19T09:01:00+09:00"
  }
 }
